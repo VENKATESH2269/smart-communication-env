@@ -1,0 +1,10 @@
+name: smart-communication-env
+version: 1.0
+
+environment:
+  entry_point: app.env:MessageEnv
+
+tasks:
+  - id: easy
+  - id: medium
+  - id: hard
